@@ -5,3 +5,5 @@ Welcome to the 301Team12- wiki!
 * [[User Interface and Storyboard|User Interface and Storyboard]]
 * [[UML Class Diagram|UML Class Diagram]]
 * [[Release Planning|Release Planning]]
+* [[Glossary|Glossary]]
+* Information Sources
