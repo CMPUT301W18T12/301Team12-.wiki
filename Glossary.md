@@ -2,6 +2,6 @@ Define any special terminology in the application domain (i.e., not programming 
 
 ## Terminology
 
-*Driver
+* Driver
  
 
