@@ -1,4 +1,3 @@
 * [[Home|Home]]
 * Requirements Specification
-  * Use cases
-  * Test cases
+[[User Cases|User Cases]]
