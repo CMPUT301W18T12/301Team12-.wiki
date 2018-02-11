@@ -1,4 +1,4 @@
 * [[Home|Home]]
 * Requirements Specification
-* [[Use Cases|Use Cases]]
+  * [[Use Cases|Use Cases]]
 * [[User Interface and Storyboard|User Interface and Storyboard]]
