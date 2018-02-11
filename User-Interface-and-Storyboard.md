@@ -5,5 +5,4 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 ## StoryBoard For Driver
 
 ***
- *![Driver version 1](.)
-
+* ![Driver version 1](no)
