@@ -1,8 +1,15 @@
-***
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+### Use Case version 1
+
+| Item  | Description |
+| :------------- | :-------------: |
+| Title  |   |
+| Primary Actor |   |
+| Goal | |
+| Trigger| |
+| Precondition | |
+| Postcondition | |
+| Basic Flow | |
+| Exceptions | |
 
 	
 					
