@@ -1,1 +1,1 @@
-Use Cases
+[Use cases](https://github.com/CMPUT301W18T12/301Team12-/wiki/Requirements/Use_cases)
