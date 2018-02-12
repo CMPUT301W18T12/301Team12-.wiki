@@ -96,7 +96,7 @@
 | Exceptions | lost internet connection <br>... |
 
 
-### User Case 4.1 <br> (US 04.01.01)
+### User Case 4.1 <br> (US 04.01.01, US 04.02.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *search for tasks* |
