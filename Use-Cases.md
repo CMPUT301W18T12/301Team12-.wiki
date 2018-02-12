@@ -35,6 +35,18 @@
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decides to delete the item <br> 3. The user press "yes" option <br> 4. The task being removed online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
+### User Case 1.4 
+| Item  | Description |
+| :------------- | :------------- |
+| Title  | *Requester VIEW task* |
+| Primary Actor | Task requester  |
+| Goal | VIEW task |
+| Trigger| The user Click the exist item on screen |
+| Precondition | Requester decides to View the detail of the post |
+| Postcondition | Requester's task detail being presented |
+| Basic Flow | 1. The user Click the existed post from the view screen <br> 2. The task detail being showed on a new interface |
+| Exceptions | lost internet connection <br> invalid input <br> ... |
+
 ### Use Case version 1
 
 | Item  | Description |
