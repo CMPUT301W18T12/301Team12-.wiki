@@ -80,7 +80,7 @@
 | Trigger| The user Click the "edit button" after entered the profile interface |
 | Precondition | user decides to edit the profile information |
 | Postcondition | user's profile information being updated |
-| Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information 4. the user presses the "save" button. |
+| Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information <br>4. the user presses the "save" button. |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 
 ### User Case 3.3 <br> (US 03.03.01)
@@ -92,7 +92,7 @@
 | Trigger| The user Click the username of other users |
 | Precondition | user decides to see the information of a user |
 | Postcondition |  some information of that user being showed in a new interface |
-| Basic Flow | 1. The User clicks the username of the other user 2. a new interface present contact information and the username of that user 3. copy the contact information from the new interface|
+| Basic Flow | 1. The User clicks the username of the other user  <br> 2. a new interface present contact information and the username of that user <br> 3. copy the contact information from the new interface|
 | Exceptions | lost internet connection <br>... |
 
 
@@ -105,7 +105,7 @@
 | Trigger| The Provider Click the "Seach" button |
 | Precondition | Provider decides to search for tasks |
 | Postcondition | Qualified tasks are being displayed in a new interface |
-| Basic Flow | 1. The provider enters keywords in the "keywords" textbox 2. press the "search" button 3. has a new interface contained all the qualified tasks with status being marked beside 4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
+| Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the "search" button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
 | Exceptions | lost internet connection <br> invalid input <br>... |
 
 
