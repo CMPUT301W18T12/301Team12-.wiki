@@ -1,5 +1,5 @@
 	
-### User Case 1.1 
+### User Case 1.1 <br> (US 01.01.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester ADD task* |
@@ -11,7 +11,7 @@
 | Basic Flow | 1. The user press "New task" button at the bottom of screen <br> 2. New interface comes out which allows the user to input detail of the task <br> 3. The user press "Post task" button <br> 4. The task being post online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
-### User Case 1.2 
+### User Case 1.2 <br> (US 01.02.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester EDIT task* |
@@ -23,7 +23,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen <br> 2. Details interface comes out which allows the user to edit detail of the task <br> 3. The user press "Post task" button <br> 4. The task being repost online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
-### User Case 1.3 
+### User Case 1.3 <br> (US 01.03.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester DELETE task* |
@@ -35,7 +35,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decides to delete the item <br> 3. The user press "yes" option <br> 4. The task being removed online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
-### User Case 1.4 
+### User Case 1.4 <br> (US 01.04.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester VIEW task* |
