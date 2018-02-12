@@ -47,6 +47,20 @@
 | Basic Flow | 1. The user Click the existed post from the view screen <br> 2. The task detail being showed on a new interface |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 
+### User Case 2.1 <br> (US 02.01.01, US 02.02.01)
+| Item  | Description |
+| :------------- | :------------- |
+| Title  | *Requester or Provider VIEW the task* |
+| Primary Actor | Task requester and provider |
+| Goal | VIEW task |
+| Trigger| The user Click the exist item on screen |
+| Precondition | Requester decides to View the details of the post |
+| Postcondition | Requester's task details being presented |
+| Basic Flow | 1. The User press "search task" option on the main interface <br> 2. The user Click the existed post from the view screen <br> 3. The task detail being showed on a new interface |
+| Exceptions | lost internet connection <br> invalid input <br> ... |
+
+
+
 ### Use Case version 1
 
 | Item  | Description |
