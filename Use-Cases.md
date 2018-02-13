@@ -111,18 +111,6 @@
 | Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the "search" button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
 | Exceptions | lost internet connection <br> invalid input <br>... |
 
-### Use Case version 1
-
-| Item  | Description |
-| :------------- | :-------------: |
-| Title  |  line 1 <br> line 2 <br> line 3 |
-| Primary Actor |   |
-| Goal | |
-| Trigger| |
-| Precondition | |
-| Postcondition | |
-| Basic Flow | |
-| Exceptions | |
 
 ***
 (5.1 match picture example, Feb 13)
@@ -139,19 +127,6 @@
 | Postcondition | The lowest bid of chosen task updated |
 | Basic Flow | 1. The user press on a task <br> 2. A new interface (including its title, description, status, and lowest bid so far, if any) appears, which allows the user to input monetary amount and shows "Send price" button <br> 3. The user inputs the monetary amount he/she will like to accept this task, then press "Make a bid" <br> 4. The task detail interface appears again with the updated bid <br> 5. A notification of "Successfully bided" comes out |
 | Exceptions | lost internet connection |	
-
-### Use Case 5.2
-### (US 05.02.01)		
-| Item  | Description |
-| :------------- | :-------------|
-| Title  | *Bided list* |
-| Primary Actor | Provider |
-| Goal | Showing a list of task that the user has bided |
-| Trigger| |
-| Precondition | |
-| Postcondition | |
-| Basic Flow | |
-| Exceptions | |
 
 ### Use Case 5.2
 ### (US 05.02.01)		
@@ -193,7 +168,7 @@
 | Exceptions | lost internet connection |
 
 ***
-(5.1 match picture example, Feb 13)
+(5.5 match picture example, Feb 13)
 
 ### Use Case 5.5
 ### (US 05.06.01)		
@@ -205,7 +180,7 @@
 | Trigger| Long click one of the bid and choose start |
 | Precondition | The task has at least one bid |
 | Postcondition | The chosen bid being accepted and change task status |
-| Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "start" <br> 4. The bid being accepted and the status of this task change to Done |
+| Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "start" <br> 4. The bid being accepted and the status of this task change to Assigned |
 | Exceptions | Lost internet connection <br> cancel |
 
 ***
@@ -224,17 +199,69 @@
 | Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "delete" <br> 4. The bid being deleted and the bidder is removed from the list |
 | Exceptions | Lost internet connection <br> cancel |
 
-
-### Use Case 5.4
-### (US 05.04.01)		
+### Use Case 6.1
+### (US 06.01.01)		
 | Item  | Description |
 | :------------- | :-------------|
+| Title  | *Provider's assigned list* |
+| Primary Actor | Provider |
+| Goal | Show a list of task that user has assigned |
+| Trigger| The user press "My assigned" button on sidebar |
+| Precondition | Sidebar interface shows|
+| Postcondition | A list of assigned task being shown, if any |
+| Basic Flow | 1. The user press "My assigned" button on sidebar <br> 2. Show a new interface including a list of tasks with its task requester username, title, status, and my accepted bid. If there isn't any task available, show "You don't have any assigned task" |
+| Exceptions | lost internet connection |
+
+### Use Case 6.2
+### (US 06.02.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Requester's assigned task* |
+| Primary Actor | Requester |
+| Goal | Show a list of task that has assigned |
+| Trigger| The user press "My assigned task" button on sidebar |
+| Precondition | Sidebar interface shows|
+| Postcondition | A list of user's task that has assigned being shown, if any |
+| Basic Flow | 1. The user press "My assigned task" button on sidebar <br> 2. A list of user's tasks with status assigned is shown. If there isn't any task available, show "You don't have any task with status assigned" |
+| Exceptions | lost internet connection |
+
+### Use Case 7.1
+### (US 07.01.01 , US 07.02.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  |  *Requester end task* |
+| Primary Actor | Requester |
+| Goal | change the status of task when it's assigned |
+| Trigger| Requester press button in detail interface of an assigned task |
+| Precondition | The requester has at least one assigned task |
+| Postcondition | The assigned task being changed to Done or Requested |
+| Basic Flow | 1. The user opens the detail interface of an assigned task <br> 2. The user press "Done" or "Requested" button at the bottom of the screen <br> 3. Update the task status to the status that user choose|
+| Exceptions | Lost internet connection |
+
+### Use Case 8.1
+### (US 08.01.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Offline editing* |
+| Primary Actor | Requester |
+| Goal | Update offline editing when regaining connectivity |
+| Trigger| User save the task when lost connection |
+| Precondition | No internet connection |
+| Postcondition | Task being updated |
+| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
+| Exceptions | Never regaining connectivity |
+
+***
+(Table Sample)
+### Use Case 
+### ()
+| Item  | Description |
+| :------------- | :------------- |
 | Title  |  |
 | Primary Actor |   |
 | Goal | |
 | Trigger| |
 | Precondition | |
 | Postcondition | |
-| Basic Flow | |
+| Basic Flow | line 1 <br> line 2 <br> line 3 |
 | Exceptions | |
-
