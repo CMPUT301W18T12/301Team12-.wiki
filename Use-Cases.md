@@ -1,5 +1,5 @@
 	
-### User Case 1.1 <br> (US 01.01.01)
+### Use Case 1.1 <br> (US 01.01.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester ADD task* |
@@ -11,7 +11,7 @@
 | Basic Flow | 1. The user press "New task" button at the bottom of screen <br> 2. New interface comes out which allows the user to input detail of the task <br> 3. The user press "Post task" button <br> 4. The task being post online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
-### User Case 1.2 <br> (US 01.02.01)
+### Use Case 1.2 <br> (US 01.02.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester EDIT task* |
@@ -23,7 +23,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen <br> 2. Details interface comes out which allows the user to edit detail of the task <br> 3. The user press "Post task" button <br> 4. The task being repost online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
-### User Case 1.3 <br> (US 01.03.01)
+### Use Case 1.3 <br> (US 01.03.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester DELETE task* |
@@ -35,7 +35,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decides to delete the item <br> 3. The user press "yes" option <br> 4. The task being removed online |
 | Exceptions | lost internet connection <br> ... |	
 
-### User Case 1.4 <br> (US 01.04.01)
+### Use Case 1.4 <br> (US 01.04.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester VIEW task* |
@@ -47,19 +47,22 @@
 | Basic Flow | 1. The user Click the existed post from the view screen <br> 2. The task detail being showed on a new interface |
 | Exceptions | lost internet connection <br>  ... |
 
-### User Case 2.1 <br> (US 02.01.01, US 02.02.01)
+***
+(2.1 is rewritten for match picture example)
+
+### Use Case 2.1 <br> (US 02.01.01 , US 02.02.01 , US 05.05.01)
 | Item  | Description |
 | :------------- | :------------- |
-| Title  | *Requester or Provider VIEW the task* |
-| Primary Actor | Task requester and provider |
+| Title  | *Task detail for Requester* |
+| Primary Actor | Task requester |
 | Goal | VIEW task |
-| Trigger| The user Click the exist item on screen |
-| Precondition | user decides to View the details of the post |
-| Postcondition | user's task details being presented |
-| Basic Flow | 1. The User press "search task" option on the main interface <br> 2. The user Click the existed post from the view screen <br> 3. The task detail being showed on a new interface |
+| Trigger| The user Click the exist task on screen |
+| Precondition | A list of task appears |
+| Postcondition | Chosen task details being presented |
+| Basic Flow | 1. The User presses a task in the list view <br> 2. The task detail being shown on a new interface including its title, description, status, a list of bids and lowest bid so far (if any) |
 | Exceptions | lost internet connection <br>  ... |
 
-### User Case 3.1 <br> (US 03.01.01)
+### Use Case 3.1 <br> (US 03.01.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Profile with unique username and contact information* |
@@ -71,7 +74,7 @@
 | Basic Flow | 1. The User enters the account information includes information in the profile <br> 2. The user press "submit" button to hand in the information; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" button to view own information |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 
-### User Case 3.2 <br> (US 03.02.01)
+### Use Case 3.2 <br> (US 03.02.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *EDIT own profile* |
@@ -83,7 +86,7 @@
 | Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information <br>4. the user presses the "save" button. |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 
-### User Case 3.3 <br> (US 03.03.01)
+### Use Case 3.3 <br> (US 03.03.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *present and get user's certain information visible* |
@@ -96,7 +99,7 @@
 | Exceptions | lost internet connection <br>... |
 
 
-### User Case 4.1 <br> (US 04.01.01, US 04.02.01)
+### Use Case 4.1 <br> (US 04.01.01, US 04.02.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *search for tasks* |
@@ -107,8 +110,6 @@
 | Postcondition | Qualified tasks are being displayed in a new interface |
 | Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the "search" button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
 | Exceptions | lost internet connection <br> invalid input <br>... |
-
-
 
 ### Use Case version 1
 
@@ -121,4 +122,119 @@
 | Precondition | |
 | Postcondition | |
 | Basic Flow | |
-| Exceptions | |			
+| Exceptions | |
+
+***
+(5.1 match picture example, Feb 13)
+
+### Use Case 5.1
+### (US 05.01.01 , US 02.01.01 , US 02.02.01)
+| Item  | Description |
+| :------------- | :------------- |
+| Title  | *Make a bit* |
+| Primary Actor | Provider |
+| Goal | Make a bit of a chosen task |
+| Trigger| The user press on "Send price" button in task detail interface |
+| Precondition | Task detail interface being shown |
+| Postcondition | The lowest bid of chosen task updated |
+| Basic Flow | 1. The user press on a task <br> 2. A new interface (including its title, description, status, and lowest bid so far, if any) appears, which allows the user to input monetary amount and shows "Send price" button <br> 3. The user inputs the monetary amount he/she will like to accept this task, then press "Make a bid" <br> 4. The task detail interface appears again with the updated bid <br> 5. A notification of "Successfully bided" comes out |
+| Exceptions | lost internet connection |	
+
+### Use Case 5.2
+### (US 05.02.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Bided list* |
+| Primary Actor | Provider |
+| Goal | Showing a list of task that the user has bided |
+| Trigger| |
+| Precondition | |
+| Postcondition | |
+| Basic Flow | |
+| Exceptions | |
+
+### Use Case 5.2
+### (US 05.02.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Provider's bided list* |
+| Primary Actor | Provider |
+| Goal | Show a list of task that user has bided |
+| Trigger| The user press "My bid" button on sidebar |
+| Precondition | Sidebar interface shows|
+| Postcondition | A list of bided task being shown, if any |
+| Basic Flow | 1. The user press "My bid" button on sidebar <br> 2. A list of tasks with status: requested or bidded, that user has bidden on, is shown. If there isn't any task available, show "You don't have any bidden task" |
+| Exceptions | lost internet connection |
+
+### Use Case 5.3
+### (US 05.03.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Requester bid notification* |
+| Primary Actor | Requester |
+| Goal | Notify user when someone bid on his/her task |
+| Trigger| Someone bid on requester's task |
+| Precondition | Requester has at least one task |
+| Postcondition | A bid notification being shown |
+| Basic Flow | 1. Someone bids on user's task <br> 2. A notification appears on top of screen with name of the task |
+| Exceptions | Lost internet connection |
+
+### Use Case 5.4
+### (US 05.04.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Requester's bided task* |
+| Primary Actor | Requester |
+| Goal | Show a list of task that has bidden by providers |
+| Trigger| The user press "My bided task" button on sidebar |
+| Precondition | Sidebar interface shows|
+| Postcondition | A list of user's task that has bidden by providers being shown, if any |
+| Basic Flow | 1. The user press "My bided task" button on sidebar <br> 2. A list of user's tasks with status bidded is shown. If there isn't any task available, show "You don't have any task with status bidded" |
+| Exceptions | lost internet connection |
+
+***
+(5.1 match picture example, Feb 13)
+
+### Use Case 5.5
+### (US 05.06.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Accept a bid*  |
+| Primary Actor | Requester |
+| Goal | Accept a bid of a task |
+| Trigger| Long click one of the bid and choose start |
+| Precondition | The task has at least one bid |
+| Postcondition | The chosen bid being accepted and change task status |
+| Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "start" <br> 4. The bid being accepted and the status of this task change to Done |
+| Exceptions | Lost internet connection <br> cancel |
+
+***
+(5.6 match picture example, Feb 13)
+
+### Use Case 5.6
+### (US 05.07.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Decline a bid*  |
+| Primary Actor | Requester |
+| Goal | Decline a bid of a task |
+| Trigger| Long click one of the bid and choose delete |
+| Precondition | The task has at least one bid |
+| Postcondition | The chosen bid being deleted from list |
+| Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "delete" <br> 4. The bid being deleted and the bidder is removed from the list |
+| Exceptions | Lost internet connection <br> cancel |
+
+
+### Use Case 5.4
+### (US 05.04.01)		
+| Item  | Description |
+| :------------- | :-------------|
+| Title  |  |
+| Primary Actor |   |
+| Goal | |
+| Trigger| |
+| Precondition | |
+| Postcondition | |
+| Basic Flow | |
+| Exceptions | |
+
