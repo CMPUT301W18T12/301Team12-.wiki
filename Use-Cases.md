@@ -37,6 +37,7 @@
 | Postcondition | Requester's edited task being successfully post |
 | Basic Flow | 1. The user Click the existed post from the view screen <br> 2. Details interface comes out which allows the user to edit detail of the task <br> 3. The user press "Post task" button <br> 4. The task being repost online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
+| Related UC| UC 1.2|
 
 ### Use Case 1.4 <br> (US 01.04.01)
 | Item  | Description |
@@ -88,6 +89,7 @@
 | Postcondition | user's profile information being updated |
 | Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information <br>4. the user presses the "save" button. |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
+|Related UC| UC 3.1|
 
 ### Use Case 3.3 <br> (US 03.03.01)
 | Item  | Description |
