@@ -82,7 +82,7 @@
 | Postcondition | user's profile details being presented |
 | Basic Flow | 1. The User enters the account information includes information in the profile <br> 2. The user press "save" button to hand in the information; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" in the filter to view own information |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
-| Constrain| 1.  | 
+| Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.  | 
 
 ### Use Case 3.2 <br> (US 03.02.01)
 | Item  | Description |
@@ -96,6 +96,7 @@
 | Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information <br>4. the user presses the "save" button. |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 |Related UC| UC 3.1|
+|Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.|
 
 ### Use Case 3.3 <br> (US 03.03.01)
 | Item  | Description |
@@ -108,6 +109,7 @@
 | Postcondition |  some information of that user being showed in a new interface |
 | Basic Flow | 1. The User clicks the username of the other user  <br> 2. a new interface present contact information and the username of that user <br> 3. copy the contact information from the new interface|
 | Exceptions | lost internet connection <br>... |
+| Constrain| 1. can't view details of item that does not exist (have to have items in list)| 
 
 
 ### Use Case 4.1 <br> (US 04.01.01, US 04.02.01)
@@ -119,9 +121,9 @@
 | Trigger| The Provider Click the "Seach" button |
 | Precondition | Provider decides to search for tasks |
 | Postcondition | Qualified tasks are being displayed in a new interface |
-| Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the "search" button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
+| Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the search button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
 | Exceptions | lost internet connection <br> invalid input <br>... |
-
+| Constrain| 1. keyweord shorter than 20 characters|
 
 ***
 (5.1 match picture example, Feb 13)
