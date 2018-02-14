@@ -11,6 +11,9 @@
 | Basic Flow | 1. The user press "New task" button at the bottom of screen <br> 2. New interface comes out which allows the user to input detail of the task <br> 3. The user press "Post task" button <br> 4. The task being post online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
+***
+(Request fixing 1.2 and 1.3)
+
 ### Use Case 1.2 <br> (US 01.02.01)
 | Item  | Description |
 | :------------- | :------------- |
@@ -127,6 +130,7 @@
 | Postcondition | The lowest bid of chosen task updated |
 | Basic Flow | 1. The user press on a task <br> 2. A new interface (including its title, description, status, and lowest bid so far, if any) appears, which allows the user to input monetary amount and shows "Send price" button <br> 3. The user inputs the monetary amount he/she will like to accept this task, then press "Make a bid" <br> 4. The task detail interface appears again with the updated bid <br> 5. A notification of "Successfully bided" comes out |
 | Exceptions | lost internet connection |	
+| Related UC | UC 4.1 <br> UC 5.2 |
 
 ### Use Case 5.2
 ### (US 05.02.01)		
@@ -140,6 +144,7 @@
 | Postcondition | A list of bided task being shown, if any |
 | Basic Flow | 1. The user press "My bid" button on sidebar <br> 2. A list of tasks with status: requested or bidded, that user has bidden on, is shown. If there isn't any task available, show "You don't have any bidden task" |
 | Exceptions | lost internet connection |
+| Related UC | UC 4.1 |
 
 ### Use Case 5.3
 ### (US 05.03.01)		
@@ -166,6 +171,7 @@
 | Postcondition | A list of user's task that has bidden by providers being shown, if any |
 | Basic Flow | 1. The user press "My bided task" button on sidebar <br> 2. A list of user's tasks with status bidded is shown. If there isn't any task available, show "You don't have any task with status bidded" |
 | Exceptions | lost internet connection |
+| Related UC | UC 1.2 |
 
 ***
 (5.5 match picture example, Feb 13)
@@ -182,6 +188,7 @@
 | Postcondition | The chosen bid being accepted and change task status |
 | Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "start" <br> 4. The bid being accepted and the status of this task change to Assigned |
 | Exceptions | Lost internet connection <br> cancel |
+| Related UC | UC 2.1 |
 
 ***
 (5.6 match picture example, Feb 13)
@@ -198,6 +205,7 @@
 | Postcondition | The chosen bid being deleted from list |
 | Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "delete" <br> 4. The bid being deleted and the bidder is removed from the list |
 | Exceptions | Lost internet connection <br> cancel |
+| Related UC | UC 2.1 |
 
 ### Use Case 6.1
 ### (US 06.01.01)		
@@ -211,6 +219,7 @@
 | Postcondition | A list of assigned task being shown, if any |
 | Basic Flow | 1. The user press "My assigned" button on sidebar <br> 2. Show a new interface including a list of tasks with its task requester username, title, status, and my accepted bid. If there isn't any task available, show "You don't have any assigned task" |
 | Exceptions | lost internet connection |
+| Related UC | UC 4.1 |
 
 ### Use Case 6.2
 ### (US 06.02.01)		
@@ -224,6 +233,7 @@
 | Postcondition | A list of user's task that has assigned being shown, if any |
 | Basic Flow | 1. The user press "My assigned task" button on sidebar <br> 2. A list of user's tasks with status assigned is shown. If there isn't any task available, show "You don't have any task with status assigned" |
 | Exceptions | lost internet connection |
+| Related UC | UC 1.2 |
 
 ### Use Case 7.1
 ### (US 07.01.01 , US 07.02.01)		
@@ -237,6 +247,7 @@
 | Postcondition | The assigned task being changed to Done or Requested |
 | Basic Flow | 1. The user opens the detail interface of an assigned task <br> 2. The user press "Done" or "Requested" button at the bottom of the screen <br> 3. Update the task status to the status that user choose|
 | Exceptions | Lost internet connection |
+| Related UC | UC 2.1 |
 
 ### Use Case 8.1
 ### (US 08.01.01)		
@@ -250,6 +261,7 @@
 | Postcondition | Task being updated |
 | Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
 | Exceptions | Never regaining connectivity |
+| Related UC | UC 1.3 |
 
 ***
 (Table Sample)
