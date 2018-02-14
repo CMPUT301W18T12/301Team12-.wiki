@@ -17,6 +17,18 @@
 ### Use Case 1.2 <br> (US 01.02.01)
 | Item  | Description |
 | :------------- | :------------- |
+| Title  | *Requester VIEW task* |
+| Primary Actor | Task requester  |
+| Goal | VIEW task |
+| Trigger| The user Click the exist item on screen |
+| Precondition | user decides to View the detail of the post |
+| Postcondition | user's task detail being presented |
+| Basic Flow | 1. The user Click the existed post from the view screen <br> 2. The task detail being showed on a new interface |
+| Exceptions | lost internet connection <br>  ... |
+
+### Use Case 1.3 <br> (US 01.03.01)
+| Item  | Description |
+| :------------- | :------------- |
 | Title  | *Requester EDIT task* |
 | Primary Actor | Task requester  |
 | Goal | EDIT task |
@@ -26,7 +38,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen <br> 2. Details interface comes out which allows the user to edit detail of the task <br> 3. The user press "Post task" button <br> 4. The task being repost online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 
-### Use Case 1.3 <br> (US 01.03.01)
+### Use Case 1.4 <br> (US 01.04.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester DELETE task* |
@@ -37,18 +49,6 @@
 | Postcondition | Requester's task being successfully removed |
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decides to delete the item <br> 3. The user press "yes" option <br> 4. The task being removed online |
 | Exceptions | lost internet connection <br> ... |	
-
-### Use Case 1.4 <br> (US 01.04.01)
-| Item  | Description |
-| :------------- | :------------- |
-| Title  | *Requester VIEW task* |
-| Primary Actor | Task requester  |
-| Goal | VIEW task |
-| Trigger| The user Click the exist item on screen |
-| Precondition | user decides to View the detail of the post |
-| Postcondition | user's task detail being presented |
-| Basic Flow | 1. The user Click the existed post from the view screen <br> 2. The task detail being showed on a new interface |
-| Exceptions | lost internet connection <br>  ... |
 
 ***
 (2.1 is rewritten for match picture example)
@@ -62,7 +62,7 @@
 | Trigger| The user Click the exist task on screen |
 | Precondition | A list of task appears |
 | Postcondition | Chosen task details being presented |
-| Basic Flow | 1. The User presses a task in the list view <br> 2. The task detail being shown on a new interface including its title, description, status, a list of bids and lowest bid so far (if any) |
+| Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list|
 | Exceptions | lost internet connection <br>  ... |
 
 ### Use Case 3.1 <br> (US 03.01.01)
