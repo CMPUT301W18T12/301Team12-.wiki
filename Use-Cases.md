@@ -1,5 +1,5 @@
 (match)
-### Use Case 1.1 <br> (US 01.01.01)
+### Use Case 1.1 <br>
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester ADD task* |
@@ -11,11 +11,12 @@
 | Basic Flow | 1. After login select "agree" on the pop-up, enter the list interface choose "my tasks" in the filter <br> 2. The user press "+" button at the bottom of screen <br> 3. New interface comes out which allows the user to input detail of the task <br> 4. The user press "Save" button <br> 5. The task being post online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 |Constrain| 1. the task name has to be shorter than 20 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
+|Related artifact| US 01.01.01|
 
 ***
 (Request fixing 1.2 and 1.3)
 
-### Use Case 1.2 <br> (US 01.02.01)
+### Use Case 1.2 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester VIEW task* |
@@ -28,8 +29,9 @@
 | Exceptions | lost internet connection <br>  ... |
 |Related UC| UC 1.1|
 |Constrain| 1. have to click the selected item |
+|Related artifact| US 01.02.01|
 
-### Use Case 1.3 <br> (US 01.03.01)
+### Use Case 1.3 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester EDIT task* |
@@ -42,8 +44,9 @@
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
 | Related UC| UC 1.2|
 | Constrain| 1. the task name has to be shorter than 20 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
+|Related artifact| US 01.03.01|
 
-### Use Case 1.4 <br> (US 01.04.01)
+### Use Case 1.4 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Requester DELETE task* |
@@ -55,10 +58,11 @@
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "delete" option <br> 4. The task being removed online |
 | Exceptions | lost internet connection <br> ... |	
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
+|Related artifact| US 01.04.01|
 ***
 (2.1 is rewritten for match picture example)
 
-### Use Case 2.1 <br> (US 02.01.01 , US 02.02.01 , US 05.05.01)
+### Use Case 2.1 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Task detail for Requester* |
@@ -70,8 +74,9 @@
 | Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list|
 | Exceptions | lost internet connection <br>  ... |
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
+|Related Artifact| US 02.01.01 <br> US 02.02.01 <br> US 05.05.01|
 
-### Use Case 3.1 <br> (US 03.01.01)
+### Use Case 3.1 <br>
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Profile with unique username and contact information* |
@@ -83,8 +88,9 @@
 | Basic Flow | 1. The User enters the account information includes information in the profile <br> 2. The user press "save" button to hand in the information; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" in the filter to view own information |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 | Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.  | 
+|Related artifact| US 03.01.01|
 
-### Use Case 3.2 <br> (US 03.02.01)
+### Use Case 3.2 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *EDIT own profile* |
@@ -97,8 +103,9 @@
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 |Related UC| UC 3.1|
 |Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.|
+|Related Artifact|US 03.02.01|
 
-### Use Case 3.3 <br> (US 03.03.01)
+### Use Case 3.3 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *present and get user's certain information visible* |
@@ -110,9 +117,9 @@
 | Basic Flow | 1. The User clicks the username of the other user  <br> 2. a new interface present contact information and the username of that user <br> 3. copy the contact information from the new interface|
 | Exceptions | lost internet connection <br>... |
 | Constrain| 1. can't view details of item that does not exist (have to have items in list)| 
+|Related Artifact|US 03.03.01|
 
-
-### Use Case 4.1 <br> (US 04.01.01, US 04.02.01)
+### Use Case 4.1 <br> 
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *search for tasks* |
@@ -123,8 +130,8 @@
 | Postcondition | Qualified tasks are being displayed in a new interface |
 | Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the search button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
 | Exceptions | lost internet connection <br> invalid input <br>... |
-| Constrain| 1. keyweord shorter than 20 characters|
-
+| Constrain| 1. keyword shorter than 20 characters|
+|Related Artifact|US 04.01.01 <br> US 04.02.01|
 ***
 (5.1 match picture example, Feb 13)
 
