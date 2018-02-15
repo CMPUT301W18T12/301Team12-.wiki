@@ -136,7 +136,6 @@
 (5.1 match picture example, Feb 13)
 
 ### Use Case 5.1
-### (US 05.01.01 , US 02.01.01 , US 02.02.01)
 | Item  | Description |
 | :------------- | :------------- |
 | Title  | *Make a bit* |
@@ -149,9 +148,9 @@
 | Exceptions | lost internet connection |	
 | Related UC | UC 4.1 <br> UC 5.2 |
 | Constraint | The input monetary amount must lower than current bid |
+| Related artifact | US 05.01.01 , US 02.01.01 , US 02.02.01 |
 
 ### Use Case 5.2
-### (US 05.02.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Provider's bided list* |
@@ -164,10 +163,10 @@
 | Exceptions | lost internet connection |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
+| Related artifact | US 05.02.01 |
 
 
 ### Use Case 5.3
-### (US 05.03.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Requester bid notification* |
@@ -179,9 +178,9 @@
 | Basic Flow | 1. Someone bids on user's task <br> 2. A notification appears on top of screen with name of the task |
 | Exceptions | Lost internet connection |
 | Constraint | Must under requester account |
+| Related artifact | US 05.03.01 |
 
 ### Use Case 5.4
-### (US 05.04.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Requester's bided task* |
@@ -194,12 +193,12 @@
 | Exceptions | lost internet connection |
 | Related UC | UC 1.2 |
 | Constraint | Must under requester account |
+| Related artifact | US 05.04.01 |
 
 ***
 (5.5 match picture example, Feb 13)
 
 ### Use Case 5.5
-### (US 05.06.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Accept a bid*  |
@@ -212,12 +211,12 @@
 | Exceptions | Lost internet connection <br> cancel |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
+| Related artifact | US 05.06.01 |
 
 ***
 (5.6 match picture example, Feb 13)
 
 ### Use Case 5.6
-### (US 05.07.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Decline a bid*  |
@@ -230,9 +229,9 @@
 | Exceptions | Lost internet connection <br> cancel |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
+| Related artifact | US 05.07.01 |
 
 ### Use Case 6.1
-### (US 06.01.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Provider's assigned list* |
@@ -245,9 +244,9 @@
 | Exceptions | lost internet connection |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
+| Related artifact | US 06.01.01 |
 
 ### Use Case 6.2
-### (US 06.02.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Requester's assigned task* |
@@ -260,9 +259,9 @@
 | Exceptions | lost internet connection |
 | Related UC | UC 1.2 |
 | Constraint | Must under requester account |
+| Related artifact | US 06.02.01 |
 
 ### Use Case 7.1
-### (US 07.01.01 , US 07.02.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  |  *Requester end task* |
@@ -275,9 +274,9 @@
 | Exceptions | Lost internet connection |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
+| Related artifact | US 07.01.01 , US 07.02.01 |
 
 ### Use Case 8.1
-### (US 08.01.01)		
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Offline editing* |
@@ -290,6 +289,7 @@
 | Exceptions | Never regaining connectivity |
 | Related UC | UC 1.3 |
 | Constraint | Must under requester account |
+| Related artifact | US 08.01.01 |
 
 ***
 (Table Sample)
