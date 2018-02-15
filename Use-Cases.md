@@ -132,8 +132,7 @@
 | Exceptions | lost internet connection <br> invalid input <br>... |
 | Constrain| 1. keyword shorter than 20 characters|
 |Related Artifact|US 04.01.01 <br> US 04.02.01|
-***
-(5.1 match picture example, Feb 13)
+
 
 ### Use Case 5.1
 | Item  | Description |
@@ -150,16 +149,17 @@
 | Constraint | The input monetary amount must lower than current bid |
 | Related artifact | US 05.01.01 , US 02.01.01 , US 02.02.01 |
 
+
 ### Use Case 5.2
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Provider's bided list* |
 | Primary Actor | Provider |
 | Goal | Show a list of task that user has bided |
-| Trigger| The user press "My bid" button on sidebar |
-| Precondition | Sidebar interface shows|
+| Trigger| The user press "Bidded" button on scroll down menu |
+| Precondition | scroll down interface shows|
 | Postcondition | A list of bided task being shown, if any |
-| Basic Flow | 1. The user press "My bid" button on sidebar <br> 2. A list of tasks with status: requested or bidded, that user has bidden on, is shown. If there isn't any task available, show "You don't have any bidden task" |
+| Basic Flow | 1. The user press "Bidded" button on scroll down menu <br> 2. A list of tasks with status: requested or bidded, that user has bidden on, is shown. If there isn't any task available, show "You don't have any bidden task" |
 | Exceptions | lost internet connection |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
@@ -180,23 +180,22 @@
 | Constraint | Must under requester account |
 | Related artifact | US 05.03.01 |
 
+
 ### Use Case 5.4
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Requester's bided task* |
 | Primary Actor | Requester |
 | Goal | Show a list of task that has bidden by providers |
-| Trigger| The user press "My bided task" button on sidebar |
+| Trigger| The user press "Bidded" button on scroll down menu |
 | Precondition | Sidebar interface shows|
 | Postcondition | A list of user's task that has bidden by providers being shown, if any |
-| Basic Flow | 1. The user press "My bided task" button on sidebar <br> 2. A list of user's tasks with status bidded is shown. If there isn't any task available, show "You don't have any task with status bidded" |
+| Basic Flow | 1. The user press "Bidded" button on scroll down menu <br> 2. A list of user's tasks with status bidded is shown. If there isn't any task available, show "You don't have any task with status bidded" |
 | Exceptions | lost internet connection |
 | Related UC | UC 1.2 |
 | Constraint | Must under requester account |
 | Related artifact | US 05.04.01 |
 
-***
-(5.5 match picture example, Feb 13)
 
 ### Use Case 5.5
 | Item  | Description |
@@ -213,8 +212,6 @@
 | Constraint | Must under requester account |
 | Related artifact | US 05.06.01 |
 
-***
-(5.6 match picture example, Feb 13)
 
 ### Use Case 5.6
 | Item  | Description |
@@ -231,20 +228,22 @@
 | Constraint | Must under requester account |
 | Related artifact | US 05.07.01 |
 
+
 ### Use Case 6.1
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Provider's assigned list* |
 | Primary Actor | Provider |
 | Goal | Show a list of task that user has assigned |
-| Trigger| The user press "My assigned" button on sidebar |
-| Precondition | Sidebar interface shows|
+| Trigger| The user press "Assigned" button on scroll down menu |
+| Precondition | Scroll down interface shows|
 | Postcondition | A list of assigned task being shown, if any |
-| Basic Flow | 1. The user press "My assigned" button on sidebar <br> 2. Show a new interface including a list of tasks with its task requester username, title, status, and my accepted bid. If there isn't any task available, show "You don't have any assigned task" |
+| Basic Flow | 1. The user press "Assigned" button on scroll down menu <br> 2. Show a new interface including a list of tasks with its task requester username, title, status, and my accepted bid. If there isn't any task available, show "You don't have any assigned task" |
 | Exceptions | lost internet connection |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
 | Related artifact | US 06.01.01 |
+
 
 ### Use Case 6.2
 | Item  | Description |
@@ -252,14 +251,15 @@
 | Title  | *Requester's assigned task* |
 | Primary Actor | Requester |
 | Goal | Show a list of task that has assigned |
-| Trigger| The user press "My assigned task" button on sidebar |
-| Precondition | Sidebar interface shows|
+| Trigger| The user press "Assigned" button on scroll down menu |
+| Precondition | Scroll down interface shows|
 | Postcondition | A list of user's task that has assigned being shown, if any |
-| Basic Flow | 1. The user press "My assigned task" button on sidebar <br> 2. A list of user's tasks with status assigned is shown. If there isn't any task available, show "You don't have any task with status assigned" |
+| Basic Flow | 1. The user press Assigned <br> 2. A list of user's tasks with status assigned is shown. If there isn't any task available, show "You don't have any task with status assigned" |
 | Exceptions | lost internet connection |
 | Related UC | UC 1.2 |
 | Constraint | Must under requester account |
 | Related artifact | US 06.02.01 |
+
 
 ### Use Case 7.1
 | Item  | Description |
@@ -275,6 +275,7 @@
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
 | Related artifact | US 07.01.01 , US 07.02.01 |
+
 
 ### Use Case 8.1
 | Item  | Description |
