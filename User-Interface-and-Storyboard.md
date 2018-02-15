@@ -4,7 +4,7 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 
 ## StoryBoard
+[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png">](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
+(Click picture to view original picture)
 
-![Driver version 1](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
 
-[(Click here to view full picture)](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
