@@ -2,10 +2,7 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 
 
-## StoryBoard For Driver
+## StoryBoard
 
-* ![Driver version 1](photo_url_here)
+* ![Driver version 1](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
 
-
-## StoryBoard For Rider
-* ![Rider version 1](photo_url_here)
