@@ -2,9 +2,9 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 
 
+
 ## StoryBoard
 
-* ![Driver version 1](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
+![Driver version 1](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
 
-View full picture at https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png
-
+[(Click here to view full picture)](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
