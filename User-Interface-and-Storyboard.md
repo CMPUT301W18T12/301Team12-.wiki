@@ -6,3 +6,5 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 * ![Driver version 1](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
 
+View full picture at https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png
+
