@@ -302,9 +302,9 @@
 | Precondition | User has a task for photographs to be added |
 | Postcondition | Photographs being attached to a task |
 | Basic Flow | 1. User creates a task <br> 2. User attach one or more photographs associated with this task <br> |
-| Exceptions | Each photograph to be under 65536 bytes in size |
+| Exceptions | Photographs type doesn't support |
 | Related UC | UC 1.1 |
-| Constraint | Must under requester account and smaller than largest size device can support |
+| Constraint | Must under requester account and Each photograph to be under 65536 bytes in size |
 | Related artifact | US 09.01.01 <br> US 09.03.01|
 
 ### Use Case 9.2
@@ -336,3 +336,33 @@
 | Related UC | UC 1.3 <br> UC 1.1 |
 | Constraint | Must under requester account |
 | Related artifact | US 01.01.01 <br> US 01.03.01 |
+
+### Use Case 10.2
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *View Task Geolocation* |
+| Primary Actor | Requester, Provider |
+| Goal | View geolocation info associated with a map |
+| Trigger| User view a task |
+| Precondition | User has a task |
+| Postcondition | Geolocation of task being shown |
+| Basic Flow | 1. User edit / view a task <br> 2. Geolocation shown with the map |
+| Exceptions | Map doesn't render |
+| Related UC | UC 1.3 <br> UC 1.2 |
+| Constraint | Map need to be shown |
+| Related artifact | US 01.01.02 <br> US 01.01.03 |
+
+### Use Case 10.3
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Provider Task Map Overview * |
+| Primary Actor | Provider |
+| Goal | 5 km of provider's current location's task shown on the map with status |
+| Trigger| Provider wants to view tasks with 5km range and status on map  |
+| Precondition | Task being posted |
+| Postcondition | Information shown on the map |
+| Basic Flow | 1. User clicks button for task map overview <br> 2. App checks user location, renders the map and show all the task of 5 km range on the map |
+| Exceptions | No task has being posted |
+| Related UC | UC 10.1 |
+| Constraint | Tasks shown must be in the range 5 km |
+| Related artifact | US 10.01.01 |
