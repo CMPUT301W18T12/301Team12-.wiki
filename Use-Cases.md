@@ -10,7 +10,7 @@
 | Postcondition | Requester's task being successfully post |
 | Basic Flow | 1. After login select "agree" on the pop-up, enter the list interface choose "my tasks" in the filter <br> 2. The user press "+" button at the bottom of screen <br> 3. New interface comes out which allows the user to input detail of the task <br> 4. The user press "Save" button <br> 5. The task being post online |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
-|Constrain| 1. the task name has to be shorter than 20 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
+|Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
 |Related artifact| US 01.01.01|
 
 ***
@@ -43,7 +43,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "edit" option <br> 4. The task being repost online |
 | Exceptions | lost internet connection <br> invalid input <br>  there is provider bid on this task<br>... |	
 | Related UC| UC 1.2|
-| Constrain| 1. the task name has to be shorter than 20 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
+| Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
 |Related artifact| US 01.03.01|
 
 ### Use Case 1.4 <br> 
