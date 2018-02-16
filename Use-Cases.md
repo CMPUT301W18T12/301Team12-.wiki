@@ -8,9 +8,9 @@
 | Trigger| The user presses the "New task" button |
 | Precondition | Requester knows the detail of the task he/she wants to request |
 | Postcondition | Requester's task being successfully post |
-| Basic Flow | 1. After login select "agree" on the pop-up, enter the list interface choose "my tasks" in the filter <br> 2. The user press "+" button at the bottom of screen <br> 3. New interface comes out which allows the user to input detail of the task <br> 4. The user press "Save" button <br> 5. The task being post online |
+| Basic Flow | 1. After login select "agree" on the pop-up, enter the list interface choose "my tasks" in the filter <br> 2. The user press "+" button at the bottom of screen <br> 3. New interface comes out which allows the user to input detail of the task( a title, brief description etc) <br> 4. The user press "Save" button <br> 5. The task being post online with initial status: requested |
 | Exceptions | lost internet connection <br> invalid input <br> ... |	
-|Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
+|Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20. <br> 3. the description has to be shorter than 300 characters|
 |Related artifact| US 01.01.01|
 
 ***
@@ -43,7 +43,7 @@
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "edit" option <br> 4. The task being repost online |
 | Exceptions | lost internet connection <br> invalid input <br>  there is provider bid on this task<br>... |	
 | Related UC| UC 1.2|
-| Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
+| Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.<br> 3. the description has to be shorter than 300 characters|
 |Related artifact| US 01.03.01|
 
 ### Use Case 1.4 <br> 
@@ -71,7 +71,7 @@
 | Trigger| The user Click the exist task on screen |
 | Precondition | A list of task appears |
 | Postcondition | Chosen task details being presented |
-| Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list|
+| Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list (the task will have its status listed beside which to be one of: requested, bidded, assigned, or done. <br> 3. the task details will show up after user click(select) an item in the list in a new interface. |
 | Exceptions | lost internet connection <br>  ... |
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related Artifact| US 02.01.01 <br> US 02.02.01 <br> US 05.05.01|
