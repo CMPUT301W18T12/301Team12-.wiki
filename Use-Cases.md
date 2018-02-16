@@ -305,5 +305,5 @@
 | Exceptions | Each photograph to be under 65536 bytes in size |
 | Related UC | UC 1.1 |
 | Constraint | Must under requester account and smaller than largest size device can support |
-| Related artifact | US 09.01.01 US 09.03.01|
+| Related artifact | US 09.01.01 <br> US 09.03.01|
 
