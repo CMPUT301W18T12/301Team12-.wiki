@@ -25,10 +25,10 @@
 | Trigger| The user Click the exist item on screen |
 | Precondition | user decides to View the detail of the post |
 | Postcondition | user's task detail being presented |
-| Basic Flow | 1. The user Click the existed post from the listview screen <br> 2. The task detail being showed on a new interface |
+| Basic Flow | 1. The user Click the "my Task" from the filter <br> 2. The tasks that are posted by user will show up with tile and status will be at the right side |
 | Exceptions | lost internet connection <br>  ... |
 |Related UC| UC 1.1|
-|Constrain| 1. have to click the selected item |
+|Constrain| None|
 |Related artifact| US 01.02.01|
 
 ### Use Case 1.3 <br> 
