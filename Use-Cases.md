@@ -295,7 +295,7 @@
 ### Use Case 9.1
 | Item  | Description |
 | :------------- | :-------------|
-| Title  | * Photographs attach* |
+| Title  | *Photographs attach* |
 | Primary Actor | Requester |
 | Goal | Attach further viewable photographs for task |
 | Trigger| User attach one or more photographs on task |
