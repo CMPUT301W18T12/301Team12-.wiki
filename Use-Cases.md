@@ -137,9 +137,9 @@
 ### Use Case 5.1
 | Item  | Description |
 | :------------- | :------------- |
-| Title  | *Make a bit* |
+| Title  | *Make a bid* |
 | Primary Actor | Provider |
-| Goal | Make a bit of a chosen task |
+| Goal | Make a bid of a chosen task |
 | Trigger| The user press on "Send price" button in task detail interface |
 | Precondition | Task detail interface being shown |
 | Postcondition | The lowest bid of chosen task updated |
