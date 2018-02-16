@@ -302,7 +302,8 @@
 | Precondition | User has a task for photographs to be added |
 | Postcondition | Photographs being attached to a task |
 | Basic Flow | 1. User creates a task <br> 2. User attach one or more photographs associated with this task <br> |
-| Exceptions | Photographs size too large |
+| Exceptions | Each photograph to be under 65536 bytes in size |
 | Related UC | UC 1.1 |
 | Constraint | Must under requester account and smaller than largest size device can support |
 | Related artifact | US 09.01.01 |
+
