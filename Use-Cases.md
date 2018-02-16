@@ -355,7 +355,7 @@
 ### Use Case 10.3
 | Item  | Description |
 | :------------- | :-------------|
-| Title  | *Provider Task Map Overview * |
+| Title  | *Provider Task Map Overview* |
 | Primary Actor | Provider |
 | Goal | 5 km of provider's current location's task shown on the map with status |
 | Trigger| Provider wants to view tasks with 5km range and status on map  |
