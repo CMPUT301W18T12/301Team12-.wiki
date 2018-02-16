@@ -295,17 +295,17 @@
 ### Use Case 9.1
 | Item  | Description |
 | :------------- | :-------------|
-| Title  | *Offline editing* |
+| Title  | * Photographs attach* |
 | Primary Actor | Requester |
-| Goal | Update offline editing when regaining connectivity |
-| Trigger| User save the task when lost connection |
-| Precondition | No internet connection |
-| Postcondition | Task being updated |
-| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
-| Exceptions | Never regaining connectivity |
-| Related UC | UC 1.3 |
-| Constraint | Must under requester account |
-| Related artifact | US 08.01.01 |
+| Goal | Attach further viewable photographs for task |
+| Trigger| User attach one or more photographs on task |
+| Precondition | User has a task for photographs to be added |
+| Postcondition | Photographs being attached to a task |
+| Basic Flow | 1. User creates a task <br> 2. User attach one or more photographs associated with this task <br> |
+| Exceptions | Photographs size too large |
+| Related UC | UC 1.1 |
+| Constraint | Must under requester account and smaller than largest size device can support |
+| Related artifact | US 09.01.01 |
 
 ### Use Case 9.2
 | Item  | Description |
@@ -320,7 +320,7 @@
 | Exceptions | Never regaining connectivity |
 | Related UC | UC 1.3 |
 | Constraint | Must under requester account |
-| Related artifact | US 08.01.01 |
+| Related artifact | US 09.02.01 |
 
 ### Use Case 9.3
 | Item  | Description |
@@ -335,7 +335,7 @@
 | Exceptions | Never regaining connectivity |
 | Related UC | UC 1.3 |
 | Constraint | Must under requester account |
-| Related artifact | US 08.01.01 |
+| Related artifact | US 09.03.01 |
 
 ### Use Case 10.1
 | Item  | Description |
@@ -350,7 +350,7 @@
 | Exceptions | Never regaining connectivity |
 | Related UC | UC 1.3 |
 | Constraint | Must under requester account |
-| Related artifact | US 08.01.01 |
+| Related artifact | US 10.01.01 |
 
 ### Use Case 10.2
 | Item  | Description |
@@ -365,7 +365,7 @@
 | Exceptions | Never regaining connectivity |
 | Related UC | UC 1.3 |
 | Constraint | Must under requester account |
-| Related artifact | US 08.01.01 |
+| Related artifact | US 10.02.01 |
 
 ### Use Case 10.3
 | Item  | Description |
@@ -380,4 +380,4 @@
 | Exceptions | Never regaining connectivity |
 | Related UC | UC 1.3 |
 | Constraint | Must under requester account |
-| Related artifact | US 08.01.01 |
+| Related artifact | US 10.03.01 |
