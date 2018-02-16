@@ -4,7 +4,7 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 
 ## StoryBoard
-[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png">](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/connectPages.png)
+[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/PIC.png">](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/PIC.png)
 (Click picture to view original picture)
 
 
