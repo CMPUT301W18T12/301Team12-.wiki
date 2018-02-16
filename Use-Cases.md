@@ -85,9 +85,9 @@
 | Trigger| The user Click "my profile" in the filter |
 | Precondition | user decides to View the details of own profile |
 | Postcondition | user's profile details being presented |
-| Basic Flow | 1. The User enters the account information includes information in the profile <br> 2. The user press "save" button to hand in the information; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" in the filter to view own information |
+| Basic Flow | 1. The User enters the account information includes information in the profile <br> 2. The user press "save" button to hand in the information; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" in the filter to view own information in different fields |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
-| Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.  | 
+| Constrain| 1. has to be unique 2. username between 8 to 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.  | 
 |Related artifact| US 03.01.01|
 
 ### Use Case 3.2 <br> 
@@ -99,7 +99,7 @@
 | Trigger| The user Click the "edit button" after entered the profile interface |
 | Precondition | user decides to edit the profile information |
 | Postcondition | user's profile information being updated |
-| Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information <br>4. the user presses the "save" button. |
+| Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information in different fields <br>4. the user presses the "save" button. |
 | Exceptions | lost internet connection <br> invalid input <br> ... |
 |Related UC| UC 3.1|
 |Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length between 10 to 20.|
