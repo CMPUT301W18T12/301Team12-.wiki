@@ -307,3 +307,32 @@
 | Constraint | Must under requester account and smaller than largest size device can support |
 | Related artifact | US 09.01.01 <br> US 09.03.01|
 
+### Use Case 9.2
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Photographs view* |
+| Primary Actor | Requester, Provider|
+| Goal | View photographs attached with a task |
+| Trigger| User view photographs attached with a task |
+| Precondition | Task has photographs as attached |
+| Postcondition | Photographs attached with a task shown |
+| Basic Flow | 1. User view a task <br> 2. The photographs attached with this task shown <br> |
+| Exceptions | User viewed a task while another user is attaching another photo |
+| Related UC | UC 1.2 |
+| Constraint | Must under requester account |
+| Related artifact | US 09.02.01 |
+
+### Use Case 10.1
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *Requester specify geolocation* |
+| Primary Actor | Requester |
+| Goal | Specify further viewable geolocation to a task |
+| Trigger | User create or edit task |
+| Precondition | User has a task and map renders on device |
+| Postcondition | Geolocation being saved with a task |
+| Basic Flow | 1. User add or edit a task <br> 2. User specify geolocation on a map |
+| Exceptions | Map doesn't render  |
+| Related UC | UC 1.3 <br> UC 1.1 |
+| Constraint | Must under requester account |
+| Related artifact | US 01.01.01 <br> US 01.03.01 |
