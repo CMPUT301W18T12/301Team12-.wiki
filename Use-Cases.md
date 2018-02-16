@@ -277,7 +277,7 @@
 | Related artifact | US 07.01.01 , US 07.02.01 |
 
 
-### Use Case 9.1
+### Use Case 8.1
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Offline editing* |
@@ -306,78 +306,3 @@
 | Related UC | UC 1.1 |
 | Constraint | Must under requester account and smaller than largest size device can support |
 | Related artifact | US 09.01.01 |
-
-### Use Case 9.2
-| Item  | Description |
-| :------------- | :-------------|
-| Title  | *Offline editing* |
-| Primary Actor | Requester |
-| Goal | Update offline editing when regaining connectivity |
-| Trigger| User save the task when lost connection |
-| Precondition | No internet connection |
-| Postcondition | Task being updated |
-| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
-| Exceptions | Never regaining connectivity |
-| Related UC | UC 1.3 |
-| Constraint | Must under requester account |
-| Related artifact | US 09.02.01 |
-
-### Use Case 9.3
-| Item  | Description |
-| :------------- | :-------------|
-| Title  | *Offline editing* |
-| Primary Actor | Requester |
-| Goal | Update offline editing when regaining connectivity |
-| Trigger| User save the task when lost connection |
-| Precondition | No internet connection |
-| Postcondition | Task being updated |
-| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
-| Exceptions | Never regaining connectivity |
-| Related UC | UC 1.3 |
-| Constraint | Must under requester account |
-| Related artifact | US 09.03.01 |
-
-### Use Case 10.1
-| Item  | Description |
-| :------------- | :-------------|
-| Title  | *Offline editing* |
-| Primary Actor | Requester |
-| Goal | Update offline editing when regaining connectivity |
-| Trigger| User save the task when lost connection |
-| Precondition | No internet connection |
-| Postcondition | Task being updated |
-| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
-| Exceptions | Never regaining connectivity |
-| Related UC | UC 1.3 |
-| Constraint | Must under requester account |
-| Related artifact | US 10.01.01 |
-
-### Use Case 10.2
-| Item  | Description |
-| :------------- | :-------------|
-| Title  | *Offline editing* |
-| Primary Actor | Requester |
-| Goal | Update offline editing when regaining connectivity |
-| Trigger| User save the task when lost connection |
-| Precondition | No internet connection |
-| Postcondition | Task being updated |
-| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
-| Exceptions | Never regaining connectivity |
-| Related UC | UC 1.3 |
-| Constraint | Must under requester account |
-| Related artifact | US 10.02.01 |
-
-### Use Case 10.3
-| Item  | Description |
-| :------------- | :-------------|
-| Title  | *Offline editing* |
-| Primary Actor | Requester |
-| Goal | Update offline editing when regaining connectivity |
-| Trigger| User save the task when lost connection |
-| Precondition | No internet connection |
-| Postcondition | Task being updated |
-| Basic Flow | 1. User submits a task <br> 2. App check connection, if offline, save the task to local file <br> 3. Constantly check for regaining connection, once connection recovered, loadout local file and update it to server |
-| Exceptions | Never regaining connectivity |
-| Related UC | UC 1.3 |
-| Constraint | Must under requester account |
-| Related artifact | US 10.03.01 |
