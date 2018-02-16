@@ -159,7 +159,7 @@
 | Trigger| The user press "Bidded" button on scroll down menu |
 | Precondition | scroll down interface shows|
 | Postcondition | A list of bided task being shown, if any |
-| Basic Flow | 1. The user press "Bidded" button on scroll down menu <br> 2. A list of tasks with status: requested or bidded, that user has bidden on, is shown. If there isn't any task available, show "You don't have any bidden task" |
+| Basic Flow | 1. The user press "Bidded" button on scroll down menu <br> 2. a list of tasks that the user have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid, is shown. If there isn't any task available, show "You don't have any bidden task" |
 | Exceptions | lost internet connection |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
