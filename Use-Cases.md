@@ -41,7 +41,7 @@
 | Precondition | Requester knows the detail of the task he/she wants to request |
 | Postcondition | Requester's edited task being successfully post |
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "edit" option <br> 4. The task being repost online |
-| Exceptions | lost internet connection <br> invalid input <br> ... |	
+| Exceptions | lost internet connection <br> invalid input <br>  there is provider bid on this task<br>... |	
 | Related UC| UC 1.2|
 | Constrain| 1. the task name has to be shorter than 20 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.|
 |Related artifact| US 01.03.01|
@@ -56,7 +56,7 @@
 | Precondition | Requester decides to remove the post |
 | Postcondition | Requester's task being successfully removed |
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "delete" option <br> 4. The task being removed online |
-| Exceptions | lost internet connection <br> ... |	
+| Exceptions | lost internet connection <br> there is provider bid on this task<br>... |	
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related artifact| US 01.04.01|
 ***
