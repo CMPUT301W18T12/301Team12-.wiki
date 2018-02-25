@@ -114,7 +114,7 @@
 | Trigger| The user Click the username of other users |
 | Precondition | user decides to see the information of a user |
 | Postcondition |  some information of that user being showed in a new interface |
-| Basic Flow | 1. The User clicks the username of the other user  <br> 2. a new interface present contact information and the username of that user <br> 3. copy the contact information from the new interface|
+| Basic Flow | 1. The User clicks the username of the other user  <br> 2. a new interface present contact information and the username of that user， if the user is a provider the rating will also show up. <br> 3. copy the contact information from the new interface|
 | Exceptions | lost internet connection <br>... |
 | Constrain| 1. can't view details of item that does not exist (have to have items in list)| 
 |Related Artifact|US 03.03.01|
@@ -365,4 +365,19 @@
 | Exceptions | No task has being posted |
 | Related UC | UC 10.1 |
 | Constraint | Tasks shown must be in the range 5 km |
+| Related artifact | US 10.01.01 |
+
+### Wow Factor
+| Item  | Description |
+| :------------- | :-------------|
+| Title  | *rate the provider* |
+| Primary Actor | requester |
+| Goal | Give rating to the provider |
+| Trigger| Provider wants to rate the provider  |
+| Precondition | Task is finished |
+| Postcondition | the rating is done and saved into system |
+| Basic Flow | 1. the user click the "done" button to change the state of the task <br> 2. there is a pop-up with provider's photo and contact information, requester can rate the provider at the bottom of the screen 3. click the star(max five and min zero) and finish the rating|
+| Exceptions | 1. Task is not finished|
+| Related UC | UC 10.1 |
+| Constraint | requester have to mark the task status as "done" before rating |
 | Related artifact | US 10.01.01 |
