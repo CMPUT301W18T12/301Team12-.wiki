@@ -9,7 +9,7 @@
 | Precondition | Requester knows the detail of the task he/she wants to request |
 | Postcondition | Requester's task being successfully post |
 | Basic Flow | 1. After login select "agree" on the pop-up, enter the list interface choose "my tasks" in the filter <br> 2. The user press "+" button at the bottom of screen <br> 3. New interface comes out which allows the user to input detail of the task( a title, brief description etc) <br> 4. The user press "Save" button <br> 5. The task being post online with initial status: requested |
-| Exceptions | lost internet connection <br> invalid input <br> ... |	
+| Exceptions | invalid input <br> ... |	
 |Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20. <br> 3. the description has to be shorter than 300 characters|
 |Related artifact| US 01.01.01 <br> US 01.01.02 <br> US 01.01.03 |
 
@@ -26,7 +26,7 @@
 | Precondition | user decides to View the detail of the post |
 | Postcondition | user's task detail being presented |
 | Basic Flow | 1. The user Click the "my Task" from the filter <br> 2. The tasks that are posted by user will show up with tile and status will be at the right side |
-| Exceptions | lost internet connection <br>  ... |
+| Exceptions | ... |
 |Related UC| UC 1.1|
 |Constrain| None|
 |Related artifact| US 01.02.01|
@@ -41,7 +41,7 @@
 | Precondition | Requester knows the detail of the task he/she wants to request |
 | Postcondition | Requester's edited task being successfully post |
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "edit" option <br> 4. The task being repost online |
-| Exceptions | lost internet connection <br> invalid input <br>  there is provider bid on this task<br>... |	
+| Exceptions |  invalid input <br>  there is provider bid on this task<br>... |	
 | Related UC| UC 1.2|
 | Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20.<br> 3. the description has to be shorter than 300 characters|
 |Related artifact| US 01.03.01 <br> US 01.01.02 <br> US 01.01.03|
