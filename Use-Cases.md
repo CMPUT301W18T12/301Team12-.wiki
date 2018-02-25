@@ -378,6 +378,6 @@
 | Postcondition | the rating is done and saved into system |
 | Basic Flow | 1. the user click the "done" button to change the state of the task <br> 2. there is a pop-up with provider's photo and contact information, requester can rate the provider at the bottom of the screen 3. click the star(max five and min zero) and finish the rating|
 | Exceptions | 1. Task is not finished|
-| Related UC | UC 10.1 |
+| Related UC | UC Wow factor|
 | Constraint | requester have to mark the task status as "done" before rating |
-| Related artifact | US 10.01.01 |
+| Related artifact | US Wow factor |
