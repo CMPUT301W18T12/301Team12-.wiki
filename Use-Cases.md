@@ -59,6 +59,7 @@
 | Exceptions |  there is provider bid on this task<br>... |	
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related artifact| US 01.04.01|
+|TA Feedback part2| task that has a bid should be an exception|
 ***
 (2.1 is rewritten for match picture example)
 
@@ -75,6 +76,7 @@
 | Exceptions |   ... |
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related Artifact| US 02.01.01 <br> US 02.02.01 <br> US 05.05.01|
+|TA Feedback Part2| the user story is for both provider and requester|
 
 ### Use Case 3.1 <br>
 | Item  | Description |
@@ -89,6 +91,7 @@
 | Exceptions |  invalid input <br> ... |
 | Constrain| 1. has to be unique 2. username between 8 to 20 characters 3.the password has to contain integer and characters and has a length greater than 8 characters.  | 
 |Related artifact| US 03.01.01|
+|TA Feedback part2| 1. set password length to be more than 8 characters <br> 2. specify the contact information|
 
 ### Use Case 3.2 <br> 
 | Item  | Description |
@@ -132,7 +135,7 @@
 | Exceptions |  invalid input <br>... |
 | Constrain| 1. keyword shorter than 20 characters <br> 2.Results of search limited to those tasks with status ‘requested’ or ‘bidded’  <br> keywords should be less than 20 characters|
 |Related Artifact|US 04.01.01 <br> US 04.02.01|
-
+|TA Feedback part2| 1. Results of search limited to those tasks with status ‘requested’ or ‘bidded’ <br> 2. add characters limit on keyword|
 
 ### Use Case 5.1
 | Item  | Description |
@@ -395,3 +398,4 @@
 | Related UC | UC Wow factor|
 | Constraint | requester have to mark the task status as "done" before rating |
 | Related artifact | US Wow factor |
+| TA Feedback Part2| add wow factor (rating for provider)|
