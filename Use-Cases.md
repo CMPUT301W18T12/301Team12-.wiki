@@ -144,7 +144,7 @@
 | Precondition | Task detail interface being shown |
 | Postcondition | The lowest bid of chosen task updated |
 | Basic Flow | 1. The user press on a task <br> 2. A new interface (including its title, description, status, and lowest bid so far, if any) appears, which allows the user to input monetary amount and shows "Send price" button <br> 3. The user inputs the monetary amount he/she will like to accept this task, then press "Make a bid" <br> 4. The task detail interface appears again with the updated bid <br> 5. A notification of "Successfully bided" comes out |
-| Exceptions | lost internet connection |	
+| Exceptions | ... |	
 | Related UC | UC 4.1 <br> UC 5.2 |
 | Constraint | The input monetary amount must lower than current bid |
 | Related artifact | US 05.01.01 , US 02.01.01 , US 02.02.01 |
@@ -160,7 +160,7 @@
 | Precondition | scroll down interface shows|
 | Postcondition | A list of bided task being shown, if any |
 | Basic Flow | 1. The user press "Bidded" button on scroll down menu <br> 2. a list of tasks that the user have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid, is shown. If there isn't any task available, show "You don't have any bidden task" |
-| Exceptions | lost internet connection |
+| Exceptions | ... |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
 | Related artifact | US 05.02.01 |
@@ -176,7 +176,7 @@
 | Precondition | Requester has at least one task |
 | Postcondition | A bid notification being shown |
 | Basic Flow | 1. Someone bids on user's task <br> 2. A notification appears on top of screen with name of the task |
-| Exceptions | Lost internet connection |
+| Exceptions | ... |
 | Constraint | Must under requester account |
 | Related artifact | US 05.03.01 |
 
@@ -191,13 +191,27 @@
 | Precondition | Sidebar interface shows|
 | Postcondition | A list of user's task that has bidden by providers being shown, if any |
 | Basic Flow | 1. The user press "Bidded" button on scroll down menu <br> 2. A list of user's tasks with status bidded is shown. If there isn't any task available, show "You don't have any task with status bidded" |
-| Exceptions | lost internet connection |
+| Exceptions | ... |
 | Related UC | UC 1.2 |
 | Constraint | Must under requester account |
 | Related artifact | US 05.04.01 |
 
-
 ### Use Case 5.5
+| Item  | Description |
+| :------------- | :------------- |
+| Title  | *Bid list in Task detail for Requester* |
+| Primary Actor | Task requester |
+| Goal | VIEW bid list in certain task |
+| Trigger| The user Click the exist task on screen |
+| Precondition | A list of task appears |
+| Postcondition | Chosen task details with bid list being presented |
+| Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list (the task will have its status listed beside which to be one of: requested, bidded, assigned, or done. <br> 3. the task details with a list of bids will show up after user select a task.|
+| Exceptions | ... |
+| Constrain| Must under requester account| 
+|Related Artifact|US 05.05.01|
+
+
+### Use Case 5.6
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Accept a bid*  |
@@ -207,13 +221,13 @@
 | Precondition | The task has at least one bid |
 | Postcondition | The chosen bid being accepted and change task status |
 | Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "start" <br> 4. The bid being accepted and the status of this task change to Assigned |
-| Exceptions | Lost internet connection <br> cancel |
+| Exceptions | cancel |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
 | Related artifact | US 05.06.01 |
 
 
-### Use Case 5.6
+### Use Case 5.7
 | Item  | Description |
 | :------------- | :-------------|
 | Title  | *Decline a bid*  |
@@ -223,7 +237,7 @@
 | Precondition | The task has at least one bid |
 | Postcondition | The chosen bid being deleted from list |
 | Basic Flow | 1. The Requester long click one of the bids in task detail interface <br> 2. An alert dialog appears, "What do you want to do with this bidder?" with options "delete", "start" and "cancel" <br> 3. User press "delete" <br> 4. The bid being deleted and the bidder is removed from the list |
-| Exceptions | Lost internet connection <br> cancel |
+| Exceptions | cancel |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
 | Related artifact | US 05.07.01 |
@@ -239,7 +253,7 @@
 | Precondition | Scroll down interface shows|
 | Postcondition | A list of assigned task being shown, if any |
 | Basic Flow | 1. The user press "Assigned" button on scroll down menu <br> 2. Show a new interface including a list of tasks with its task requester username, title, status, and my accepted bid. If there isn't any task available, show "You don't have any assigned task" |
-| Exceptions | lost internet connection |
+| Exceptions | ... |
 | Related UC | UC 4.1 |
 | Constraint | Must under provider account |
 | Related artifact | US 06.01.01 |
@@ -255,7 +269,7 @@
 | Precondition | Scroll down interface shows|
 | Postcondition | A list of user's task that has assigned being shown, if any |
 | Basic Flow | 1. The user press Assigned <br> 2. A list of user's tasks with status assigned is shown. If there isn't any task available, show "You don't have any task with status assigned" |
-| Exceptions | lost internet connection |
+| Exceptions | ... |
 | Related UC | UC 1.2 |
 | Constraint | Must under requester account |
 | Related artifact | US 06.02.01 |
@@ -271,7 +285,7 @@
 | Precondition | The requester has at least one assigned task |
 | Postcondition | The assigned task being changed to Done or Requested |
 | Basic Flow | 1. The user opens the detail interface of an assigned task <br> 2. The user press "Done" or "Requested" button at the bottom of the screen <br> 3. Update the task status to the status that user choose|
-| Exceptions | Lost internet connection |
+| Exceptions | ... |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
 | Related artifact | US 07.01.01 , US 07.02.01 |
