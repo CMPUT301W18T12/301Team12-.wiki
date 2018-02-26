@@ -8,7 +8,7 @@
 | Trigger| The user presses the "New task" button |
 | Precondition | Requester knows the detail of the task he/she wants to request |
 | Postcondition | Requester's task being successfully post |
-| Basic Flow | 1. After login select "agree" on the pop-up, enter the list interface choose "my tasks" in the filter <br> 2. The user press "+" button at the bottom of screen <br> 3. New interface comes out which allows the user to input detail of the task( a title, brief description etc) <br> 4. The user press "Save" button <br> 5. The task being post online with initial status: requested |
+| Basic Flow | 1. The user adds a new task <br> 2. the user inputs detail of the task( a title, brief description etc) <br> 3. Save the task <br> 4. The task being post online with initial status: requested |
 | Exceptions | invalid input <br> ... |	
 |Constrain| 1. the task name has to be shorter than 30 characters <br> 2. the password has to contain integer and characters and has a length between 10 to 20. <br> 3. the description has to be shorter than 300 characters|
 |Related artifact| US 01.01.01 <br> US 01.01.02 <br> US 01.01.03 |
@@ -25,7 +25,7 @@
 | Trigger| The user Click the "my task" in filter |
 | Precondition | user decides to View the detail of the post |
 | Postcondition | user's task detail being presented |
-| Basic Flow | 1. The user Click the "my Task" from the filter <br> 2. The tasks that are posted by user will show up with tile and status will be at the right side |
+| Basic Flow | 1. The user select the details of the certain task(s) <br> 2. The tasks that are posted by user will show up with tile and status will be on the right side |
 | Exceptions | ... |
 |Related UC| UC 1.1|
 |Constrain| None|
@@ -55,7 +55,7 @@
 | Trigger| The user Click the exist item on screen for 3 seconds and select the DELETE option on the pop-up window |
 | Precondition | Requester decides to remove the post |
 | Postcondition | Requester's task being successfully removed |
-| Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press "delete" option <br> 4. The task being removed online |
+| Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press delete the selected task(s) <br> 4. The task being removed online |
 | Exceptions |  there is provider bid on this task<br>... |	
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related artifact| US 01.04.01|
@@ -72,7 +72,7 @@
 | Trigger| The user Click the exist task on screen |
 | Precondition | A list of task appears |
 | Postcondition | Chosen task details being presented |
-| Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list (the task will have its status listed beside which to be one of: requested, bidded, assigned, or done. <br> 3. the task details will show up after user click(select) an item in the list in a new interface. |
+| Basic Flow | 1. The User enters own tasks interface <br> 2. the tasks will show up as a list (the task will have its status listed beside which to be one of: requested, bidded, assigned, or done. <br> 3. the task details will show up after user click(select) an item in the list in a new interface. |
 | Exceptions |   ... |
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related Artifact| US 02.01.01 <br> US 02.02.01 <br> US 05.05.01|
@@ -87,7 +87,7 @@
 | Trigger| The user Click "my profile" in the filter |
 | Precondition | user decides to View the details of own profile |
 | Postcondition | user's profile details being presented |
-| Basic Flow | 1. The User enters the account information includes information in the profile which includes phone number and email address <br> 2. The user press "save" button to hand in the information; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" in the filter to view own information in different fields |
+| Basic Flow | 1. The User enters the account information includes information in the profile which includes phone number and email address <br> 2. The user hand in the information to server; if certain information is not unique there will be pop-ups to guide the user <br> 3. after the account is registered press "my profile" in the filter to view own information in different fields |
 | Exceptions |  invalid input <br> ... |
 | Constrain| 1. has to be unique 2. username between 8 to 20 characters 3.the password has to contain integer and characters and has a length greater than 8 characters.  | 
 |Related artifact| US 03.01.01|
@@ -102,7 +102,7 @@
 | Trigger| The user Click the "edit button" after entered the profile interface |
 | Precondition | user decides to edit the profile information |
 | Postcondition | user's profile information being updated |
-| Basic Flow | 1. The User press "My profile" button on the main interface <br> 2. The user press "edit" button <br> 3. The user updates the information which includes the phone number and email address in different fields <br>4. the user presses the "save" button. |
+| Basic Flow | 1. The User enters profile from the main interface <br> 2. The user edits the details(phone number, email address) <br> 3. The user updates the information which includes the phone number and email address in different fields <br>4. the user presses the "save" button. |
 | Exceptions | invalid input <br> ... |
 |Related UC| UC 3.1|
 |Constrain| 1. has to be unique 2. username shorter than 20 characters 3.the password has to contain integer and characters and has a length greater than 8.|
@@ -131,7 +131,7 @@
 | Trigger| The Provider Click the "Seach" button |
 | Precondition | Provider decides to search for tasks |
 | Postcondition | Qualified tasks are being displayed in a new interface |
-| Basic Flow | 1. The provider enters keywords in the "keywords" textbox <br> 2. press the search button <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4. There will be a "detail" button beside if clicked will show more information(task requester username, title, status, lowest bid so far (if any)) |
+| Basic Flow | 1. The provider enters keywords  <br> 2. search for the result(s) <br> 3. has a new interface contained all the qualified tasks with status being marked beside <br>  4.  user can choose to check more information(task requester username, title, status, lowest bid so far (if any)) |
 | Exceptions |  invalid input <br>... |
 | Constrain| 1. keyword shorter than 20 characters <br> 2.Results of search limited to those tasks with status ‘requested’ or ‘bidded’  <br> keywords should be less than 20 characters|
 |Related Artifact|US 04.01.01 <br> US 04.02.01|
