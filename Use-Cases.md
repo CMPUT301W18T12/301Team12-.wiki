@@ -56,10 +56,9 @@
 | Precondition | Requester decides to remove the post |
 | Postcondition | Requester's task being successfully removed |
 | Basic Flow | 1. The user Click the existed post from the view screen for more than 3 seconds <br> 2. A pop-up interface asked if the user decide to delete or edit the item <br> 3. The user press delete the selected task(s) <br> 4. The task being removed online |
-| Exceptions |  there is provider bid on this task<br>... |	
+| Exceptions |  None<br>... |	
 | Constrain| 1. can't delete item that does not exist (have to have items in list)| 
 |Related artifact| US 01.04.01|
-|TA Feedback part2| task that has a bid should be an exception|
 ***
 (2.1 is rewritten for match picture example)
 
