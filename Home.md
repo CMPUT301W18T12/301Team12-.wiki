@@ -8,3 +8,5 @@ Welcome to the 301Team12- wiki!
 * [[Glossary|Glossary]]
 * Information Sources
   * [[Competitive Product|Competitive Product]]
+
+* [[UML Diagram]]
