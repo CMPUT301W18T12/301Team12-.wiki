@@ -11,6 +11,7 @@ UC 5.1 - 5.2, 5.4 - 5.5 - 5.6 <br>
 UC 6.1 - 6.2 <br>
 UC 7.1 <br>
 UC 10.1 - 10.2 <br>
+Elasticsearch <br>
 
 ## Release 2: Before 9 April
 UC 4.1 <br>
