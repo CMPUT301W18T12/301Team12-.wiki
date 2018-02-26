@@ -16,3 +16,7 @@ Define any special terminology in the application domain (i.e., not programming 
 * Pick Up Location: Where provider could pick up the requester.
 * Destination: Where the requester wishes to go.
 
+## TA Feedback
+
+### Part2
+* Redo the define of requester and provider
