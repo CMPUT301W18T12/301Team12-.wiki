@@ -10,11 +10,9 @@ Define any special terminology in the application domain (i.e., not programming 
   * Bidded (The provider is giving the price for this task)
   * Done (The Task is finished)
          
-* Car: the Vehicle registered with the provider.
 * Bid: the price that is given by the provider on the certain task(s) from the requester.
 * Request: The task going to be posted by the requester.
-* Pick Up Location: Where provider could pick up the requester.
-* Destination: Where the requester wishes to go.
+* Location: Where provider could find the requester.
 
 ## TA Feedback
 
