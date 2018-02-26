@@ -212,6 +212,7 @@
 | Exceptions | ... |
 | Constrain| Must under requester account| 
 |Related Artifact|US 05.05.01|
+| TA Feedback Part2| Add missed US 05.05.01 |
 
 
 ### Use Case 5.6
