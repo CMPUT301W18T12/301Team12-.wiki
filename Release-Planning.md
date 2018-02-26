@@ -22,3 +22,4 @@ UC 10.3 <br>
 ## Gantt Chart
 
 [<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/GanttChart.PNG">](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/GanttChart.PNG)
+(Click picture to view original picture)
