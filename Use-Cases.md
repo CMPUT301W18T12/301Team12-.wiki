@@ -399,4 +399,4 @@
 | Constraint | requester have to mark the task status as "done" before rating |
 | Related artifact | US Wow factor |
 | TA Feedback Part2| add wow factor (rating for the provider)|
-| TA Feedback Part3| Wow factor not viewing in profile|
+| TA Feedback Part3| 1. Wow factor not only viewing in profile <br> 2. be able to show up with username and contact information <br> 3. rating page after finish the task|
