@@ -394,8 +394,9 @@
 | Precondition | Task is finished |
 | Postcondition | the rating is done and saved into system |
 | Basic Flow | 1. the user click the "done" button to change the state of the task <br> 2. there is a pop-up with provider's photo and contact information, requester can rate the provider at the bottom of the screen 3. click the star(max five and min zero) and finish the rating|
-| Exceptions | 1. Task is not finished|
+| Exceptions | 1. The task is not finished|
 | Related UC | UC Wow factor|
 | Constraint | requester have to mark the task status as "done" before rating |
 | Related artifact | US Wow factor |
-| TA Feedback Part2| add wow factor (rating for provider)|
+| TA Feedback Part2| add wow factor (rating for the provider)|
+| TA Feedback Part3| Wow factor not viewing in profile|
