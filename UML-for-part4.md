@@ -1,1 +1,1 @@
-[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/uml/PP4/UML%20finalversion%20for%20part4.png">]
+[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/uml/PP4/Part4UML%20final%20version.png">]
