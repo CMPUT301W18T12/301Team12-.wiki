@@ -407,11 +407,10 @@
 | Title  | *Sort bid list for requester based on provider's average rating* |
 | Primary Actor | requester |
 | Goal | VIEW bid list sorted based on provider's average rating |
-| Trigger| The user Click the exist task on screen |
-| Precondition | A list of task appears |
-| Postcondition | Chosen task details with bid list being presented |
-| Basic Flow | 1. The User presses "my task" button in the main interface after log in <br> 2. the tasks will show up as a list (the task will have its status listed beside which to be one of: requested, bidded, assigned, or done. <br> 3. the task details with a list of bids will show up after user select a task.|
+| Trigger| The user Click "sort bided price by rating" on screen |
+| Precondition | A list of bided price appears |
+| Postcondition | Bid list sorted in ascending order of providor'rating |
+| Basic Flow | 1. The User presses "sort bided price by rating" button in the bided price page <br> 2. the bided price will show up as a list in ascending order of providor'rating . <br>|
 | Exceptions | ... |
 | Constrain| Must under requester account| 
 |Related Artifact|US 05.05.01|
-| TA Feedback Part2| Add missed US 05.05.01 |
