@@ -19,4 +19,4 @@
 
   * [SignUpTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/SignUpTest.java)
 
-  * [UserEaditProfilrTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/UserEaditProfilrTest.java)
+  * [UserEaditProfilrTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/UserEaditProfileTest.java)
