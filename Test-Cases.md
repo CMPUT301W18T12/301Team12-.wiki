@@ -1,10 +1,10 @@
 # Summary
 * Model Test
+  * [FileIOTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/UnitTest/FileIOTest.java)
 
+  * [TaskUnitTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/UnitTest/TaskUnitTest.java) 
 
-  * [User Unit Test](https://github.com/CMPUT301W18T12/301Team12-/blob/master/app/src/test/java/com/example/dada/UserUnitTest.java)
-  * [Bidded Unit Test](https://github.com/CMPUT301W18T12/301Team12-/blob/master/app/src/test/java/com/example/dada/BiddedUnitTest.java)
-  * [Task Unit Test](https://github.com/CMPUT301W18T12/301Team12-/blob/master/app/src/test/java/com/example/dada/TaskUnitTest.java)
+  * [UserUnitTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/UnitTest/UserUnitTest.java)
 
 * Activity Test
   * [LoginTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/LoginTest.java)
