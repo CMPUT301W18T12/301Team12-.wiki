@@ -409,8 +409,8 @@
 | Goal | VIEW bid list sorted based on provider's average rating |
 | Trigger| The user Click "sort bided price by rating" on screen |
 | Precondition | A list of bided price appears |
-| Postcondition | Bid list sorted in ascending order of providor'rating |
-| Basic Flow | 1. The User presses "sort bided price by rating" button in the bided price page <br> 2. the bided price will show up as a list in ascending order of providor'rating . <br>|
+| Postcondition | Bid list sorted in ascending order of provider's rating |
+| Basic Flow | 1. The User presses "sort bided price by rating" button in the bided price page <br> 2. the bided price will show up as a list in ascending order of provider's rating . <br>|
 | Exceptions | ... |
 | Constrain| Must under requester account| 
 |Related Artifact|US 05.05.01|
