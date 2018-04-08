@@ -19,4 +19,4 @@ Welcome to the 301Team12- wiki!
     * [[Use Cases|Use Cases]]
     * [[User Stories|User stories]]
   * [[Release Planning|Release Planning]]
-  * [[Code reuse|Code reuse]]
+  * [[Reuse Statement|Reuse Statement]]
