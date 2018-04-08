@@ -15,3 +15,4 @@ Welcome to the 301Team12- wiki!
   * [[Address Feedback|Address Feedback]]
   * Requirements Specification
     * [[Use Cases|Use Cases]]
+    * [[User Stories|User stories]]
