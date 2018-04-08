@@ -1,6 +1,6 @@
-part 3-------------------------------------------------------------------------------------------
+part 3------------------------------------------------------------------------------------------
 <img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/uml/Part3%20UML.png">
-part 4-------------------------------------------------------------------------------------------
+part 4------------------------------------------------------------------------------------------
 <img src="https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/uml/PP4/Part4UML%20final%20version.png">
 
 ### TA FeedBack
@@ -9,7 +9,7 @@ part 4--------------------------------------------------------------------------
   * Missing <<boundary>>, <<control>>, and <<entity>> labels in classes
 
 part 3 UML Feedback response 
-img src=<https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/uml/PP3/Part3Feedback%20with%20Wow%20factor%20UML.png>
+<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/uml/PP3/Part3Feedback%20with%20Wow%20factor%20UML.png">
 
 * Part 4
   * Add feedback section
