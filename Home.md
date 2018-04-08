@@ -12,6 +12,5 @@ Welcome to the 301Team12- wiki!
 * [[UML Diagram]]
 
 * Part 5 
-* Requirements Specification
-  * [[Use Cases|Use Cases]]
-  * [[Test Cases|Test Cases]]
+  1 Requirements Specification
+    [[Use Cases|Use Cases]]
