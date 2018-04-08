@@ -6,7 +6,7 @@ https://github.com/searchbox-io/Jest/tree/master/jest
           License: http://www.apache.org/licenses/LICENSE-2.0
 
 JUnit
-http://junit.org/junit4/ 
+http://junit.org/junit4/                      
 License: http://junit.org/junit4/license.html
 
 Google Maps API
