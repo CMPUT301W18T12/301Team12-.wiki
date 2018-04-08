@@ -12,6 +12,6 @@ Welcome to the 301Team12- wiki!
 * [[UML Diagram]]
 
 * Part 5 
-  * * [[Address Feedback|Address Feedback]]
+  * [[Address Feedback|Address Feedback]]
   * Requirements Specification
     * [[Use Cases|Use Cases]]
