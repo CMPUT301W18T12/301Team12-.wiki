@@ -16,3 +16,4 @@ Welcome to the 301Team12- wiki!
   * Requirements Specification
     * [[Use Cases|Use Cases]]
     * [[User Stories|User stories]]
+  * [[Release Planning|Release Planning]]
