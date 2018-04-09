@@ -24,6 +24,9 @@
 17. File Input Output with GSON
 18. Align coding style, naming convention and team repo collaboration
 
+[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/GanttChart.PNG">](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/GanttChart.PNG)
+(Click picture to view original picture)
+
 ## Release 2: Before 9 April
 
 - The focus for phase 2 is wrapping the project with front end activities and the implementation of the actual APP functionalities, which are specified by the use cases.
@@ -32,7 +35,6 @@
 - All of the use case will be finalized and tested during this phase
 - Commercial video and Demo video will be made
 
-## Gantt Chart
 
-[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/GanttChart.PNG">](https://github.com/CMPUT301W18T12/301Team12-/blob/master/Picture/GanttChart.PNG)
+[<img src="https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/Release%20plan2.png">](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/Picture/Release%20plan2.png)
 (Click picture to view original picture)
