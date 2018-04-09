@@ -14,7 +14,7 @@ Welcome to the 301Team12- wiki!
 * Part 5 
   * [[Address Feedback|Address Feedback]]
   * Code Base of Prototype
-  * Code Documentation
+  * [[Code Documentation|https://github.com/CMPUT301W18T12/301Team12-/tree/part4/doc]]
   * [[Testcase|https://github.com/CMPUT301W18T12/301Team12-/tree/part4/app/src/androidTest/java/com/example/dada]]         
   * Requirements Specification
     * [[Use Cases|Use Cases]]
