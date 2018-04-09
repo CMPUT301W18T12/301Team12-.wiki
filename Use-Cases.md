@@ -318,11 +318,11 @@
 | Trigger| User attach one or more photographs on task |
 | Precondition | User has a task for photographs to be added |
 | Postcondition | Photographs being attached to a task |
-| Basic Flow | 1. User creates a task <br> 2. User attach one or more photographs associated with this task <br> |
+| Basic Flow | 1. User creates a task <br> 2. User attach one or more photographs associated with this task （at most 10)<br> |
 | Exceptions | Photographs type doesn't support |
 | Related UC | UC 1.1 |
 | Constraint | Must under requester account and Each photograph to be under 65536 bytes in size |
-| Related artifact | US 09.01.01 <br> US 09.03.01|
+| Related artifact | US 09.01.01 <br> US 09.03.01 <br> 09.01.02|
 
 ### Use Case 9.2
 | Item  | Description |
