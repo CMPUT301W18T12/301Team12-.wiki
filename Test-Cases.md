@@ -17,7 +17,7 @@
 
   * [SignUpTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/SignUpTest.java)
 
-  * [UserEaditProfileTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/UserEaditProfileTest.java)
+  * [UserEditProfileTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/UserEditProfileTest.java)
 
 * TA Feedback
    ##### Part 3
