@@ -21,6 +21,6 @@ Welcome to the 301Team12- wiki!
     * [[User Stories|User stories]]
   * [[Release Planning|Release Planning]]
   * [[Reuse Statement|Reuse Statement]]
-  * [[OOD|OOD]]
+  * [[Object-oriented design|OOD]]
   * Demo Presentation
   * [[Demo video|https://youtu.be/UpEn9pjFjXs]]
