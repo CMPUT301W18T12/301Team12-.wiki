@@ -9,17 +9,15 @@
 * Activity Test
   * [LoginTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/LoginTest.java)
 
-  * [ProviderBrowseTaskTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/ProviderBrowseTaskTest.java)
+  * [ProviderMainTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/ProviderMainTest.java)
 
   * [RequesterAddTaskTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/RequesterAddTaskTest.java)
 
-  * [RequesterBrowseTaskTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/RequesterBrowseTaskTest.java)
-
-  * [RequesterDetailTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/RequesterDetailTest.java)
+  * [RequesterMainTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/RequesterMainTest.java)
 
   * [SignUpTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/SignUpTest.java)
 
-  * [UserEaditProfilrTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/UserEaditProfileTest.java)
+  * [UserEaditProfileTest](https://github.com/CMPUT301W18T12/301Team12-/blob/part4/app/src/androidTest/java/com/example/dada/ActivityTest/UserEaditProfileTest.java)
 
 * TA Feedback
    ##### Part 3
