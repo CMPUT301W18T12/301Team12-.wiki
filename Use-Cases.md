@@ -287,12 +287,11 @@
 | Trigger| Requester press button in detail interface of an assigned task |
 | Precondition | The requester has at least one assigned task |
 | Postcondition | The assigned task being changed to Done or Requested |
-| Basic Flow | 1. The user opens the detail interface of an assigned task <br> 2. The user press "Done" or "Requested" button at the bottom of the screen <br> 3. Update the task status to the status that user choose|
+| Basic Flow | 1. The user opens the detail interface of an assigned task <br> 2. The user press "Done" or "not complete" button at the bottom of the screen <br> 3. Update the task status to the status that user choose|
 | Exceptions | ... |
 | Related UC | UC 2.1 |
 | Constraint | Must under requester account |
-| Related artifact | US 07.01.01 , US 07.02.01 |
-
+| Related artifact | US 07.01.01 , US 07.02.01, US 07.03.01 |
 
 ### Use Case 8.1
 | Item  | Description |
